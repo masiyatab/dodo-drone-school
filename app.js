@@ -137,7 +137,7 @@ function homeHtml() {
   h += "<p><a class=\"btn\" href=\"#/lesson/" + next.id + "\">▶ " + (done === 0 ? "শুরু করুন" : done >= total ? "আবার অনুশীলন করো" : "যেখানে থেমেছিলে, সেখান থেকে শুরু") + "</a></p>";
   h += "<div class=\"progress-line\" style=\"color:#fff\"><span>সব Level-এর অগ্রগতি</span><span>" + bn(done) + " / " + bn(total) + " পাঠ শেষ (" + bn(Math.round((done / total) * 100)) + "%)</span></div>";
   h += "<div class=\"bar-track\"><div class=\"bar-fill\" style=\"width:" + ((done / total) * 100) + "%\"></div></div>";
-  h += "</div><div><img src=\"images/drone-hero.jpg\" alt=\"নীল আকাশে ভেসে থাকা সাদা Quadcopter ড্রোন\" onerror=\"this.style.display='none'\" />";
+  h += "</div><div><img src=\"drone-hero.jpg\" alt=\"নীল আকাশে ভেসে থাকা সাদা Quadcopter ড্রোন\" onerror=\"this.style.display='none'\" />";
   h += "<p style=\"color:#7dd3fc;font-size:14px\">একটি Quadcopter — চারটি Level শেষে তুমি এটাই পেশাদার আত্মবিশ্বাসে ওড়াতে পারবে।</p></div>";
   h += "</div></section><main class=\"wrap\">";
 
@@ -191,7 +191,7 @@ function lessonHtml(l) {
     h += "<div class=\"step\"><h3>" + bn(i + 1) + ". " + esc(s.h) + "</h3><p>" + esc(s.b) + "</p></div>";
   });
 
-  h += videoHtml(l.video, "images/thumbs/" + l.id + ".jpg");
+  h += videoHtml(l.video, "thumbs/" + l.id + ".jpg");
 
   h += "<div class=\"diagram-note\"><h3 style=\"margin:0 0 6px\">🖼 Diagram-এর ব্যাখ্যা</h3><p style=\"margin:0\">" + esc(l.diagramCaption) + "</p>";
   h += "<p class=\"dim\" style=\"margin:8px 0 0\">Interactive Diagram অনলাইন সংস্করণে আছে; এখানে ব্যাখ্যাটা লেখা আকারে দেওয়া হলো।</p></div>";
@@ -251,7 +251,7 @@ function careerHtml() {
     h += "<article class=\"card\"><h3>" + esc(n.t) + "</h3><p>" + esc(n.b) + "</p></article>";
   });
   h += "</div>";
-  h += videoHtml(D.videos.career, "images/thumbs/career-page.jpg", "ভিডিওতে ক্যারিয়ারগুলো দেখো");
+  h += videoHtml(D.videos.career, "thumbs/career-page.jpg", "ভিডিওতে ক্যারিয়ারগুলো দেখো");
   h += "<h2 class=\"sec\" style=\"margin-top:34px\">পেশাগুলো — প্রতিদিনের কাজ ও দক্ষতা</h2>";
   c.careers.forEach(function (x) {
     h += "<article class=\"card\" style=\"margin-top:14px\"><h3>" + esc(x.t) + "</h3>";
@@ -280,7 +280,7 @@ function safetyHtml() {
   h += "<h2 class=\"sec\" style=\"margin-top:32px\">বাংলাদেশের নিয়ম — অফিসিয়াল উৎস</h2>";
   h += "<div class=\"callout sky\"><p style=\"margin:0\">" + esc(s.official) + "</p>";
   h += "<p style=\"margin:16px 0 0\"><a class=\"btn blue\" href=\"" + D.caabUrl + "\" target=\"_blank\" rel=\"noreferrer\">CAAB-এর অফিসিয়াল CAC-5 নথি (PDF) ↗</a></p></div>";
-  h += videoHtml(D.videos.safety, "images/thumbs/safety-policy.jpg", "বাংলা ব্যাখ্যার ভিডিও (বেসরকারি)");
+  h += videoHtml(D.videos.safety, "thumbs/safety-policy.jpg", "বাংলা ব্যাখ্যার ভিডিও (বেসরকারি)");
   h += "<div class=\"callout orange\">উপরের ভিডিওটি একটি বেসরকারি চ্যানেলের ব্যাখ্যা, অফিসিয়াল নিয়ম নয়। সিদ্ধান্ত নেওয়ার আগে সবসময় CAAB-এর অফিসিয়াল নথি ও সর্বশেষ notice যাচাই করো।</div></main>";
   return h;
 }
@@ -296,7 +296,7 @@ function buyingHtml() {
   h += "<h2 class=\"sec\" style=\"margin-top:32px\">কেনার আগে যা যাচাই করবে</h2><ul class=\"tight\">";
   b.checks.forEach(function (c) { h += "<li>✓ " + esc(c) + "</li>"; });
   h += "</ul>";
-  h += videoHtml(D.videos.buying, "images/thumbs/buying-used.jpg", "Second-hand ড্রোন কেনার আগে");
+  h += videoHtml(D.videos.buying, "thumbs/buying-used.jpg", "Second-hand ড্রোন কেনার আগে");
   h += "<p style=\"margin-top:26px\"><a class=\"btn\" href=\"#/lesson/drone-types\">Level ১-এর “ড্রোনের প্রকার” পাঠ →</a></p></main>";
   return h;
 }
